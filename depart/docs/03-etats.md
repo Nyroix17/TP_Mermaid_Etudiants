@@ -4,7 +4,7 @@
 
 **Objet suivi :** **une seule réservation**, depuis sa création par `creerSiDisponible` jusqu'à l'une de ses fins possibles.
 
-**Périmètre :** le cycle commence quand la réservation existe, c'est-à-dire après des dates valides et un logement disponible. La saisie et le contrôle des dates appartiennent au [parcours](01-parcours.md), pas à la vie de la réservation. Contrairement au parcours et à la séquence, cette vue couvre aussi l'**abandon** (R06), l'**expiration** (R07) et la **fin du séjour** (R08). Le délai de 15 minutes est simulé ; aucun minuteur n'est programmé. Les événements sont traités l'un après l'autre (pas de réponse tardive de paiement, voir le prolongement [P3](08-paiement-tardif.md)).
+**Périmètre :** le cycle commence quand la réservation existe, c'est-à-dire après des dates valides et un logement disponible. La saisie et le contrôle des dates appartiennent au [parcours](01-parcours.md), pas à la vie de la réservation. Contrairement au parcours et à la séquence, cette vue couvre aussi l'**abandon** (R06), l'**expiration** (R07) et la **fin du séjour** (R08). Le délai de 15 minutes est simulé ; aucun minuteur n'est programmé. Les événements sont traités l'un après l'autre (pas de réponse tardive de paiement).
 
 ## Diagramme
 

@@ -150,6 +150,6 @@ classDiagram
 
 ## Aides utilisées
 
-- Documentation officielle Mermaid (flowchart, sequenceDiagram, stateDiagram, classDiagram, gitGraph) et documentation GitHub sur les diagrammes.
+- Documentation officielle Mermaid (flowchart, sequenceDiagram, stateDiagram, classDiagram) et documentation GitHub sur les diagrammes.
 - Outil de rendu local : mermaid-cli 11.16.0 (Mermaid 11.16.1), utilisé pour vérifier que chaque diagramme s'affiche et pour constater l'erreur de l'extrait A.
-- **IA :** une première version de cette documentation a été rédigée avec l'assistant Claude (Anthropic). Aide reçue : proposition des diagrammes, des tableaux, des scénarios et de la revue. Validations faites : rendu de chaque bloc Mermaid, relecture de chaque règle R01–R10 contre les quatre vues, vérification que les numéros de messages cités correspondent au rendu de la séquence.
+- **IA :** une première version de cette documentation a été rédigée avec l'assistant Claude (Anthropic). Aide reçue : proposition des diagrammes, des tableaux, des scénarios et de la revue. Validations faites : rendu de chaque bloc Mermaid, relecture de chaque règle R01–R10 contre les quatre vues, vérification que les numéros de messages cités correspondent au rendu de la séquence. Décisions et corrections de l'auteur : retrait des prolongements facultatifs, indication du nom de l'auteur, publication sur GitHub et vérification du rendu des diagrammes sur la plateforme le 16/12/2026.

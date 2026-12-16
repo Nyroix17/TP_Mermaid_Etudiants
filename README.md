@@ -22,7 +22,7 @@ Documenter, de façon versionnée, le fonctionnement de la réservation du site 
 
 - **Rendu local :** mermaid-cli 11.16.0 (moteur Mermaid 11.16.1). Tous les blocs `mermaid` des fichiers ci-dessus ont été rendus sans erreur le 16/12/2026.
 - **Édition :** VS Code, aperçu Markdown (`Ctrl+Shift+V`), qui intègre le rendu Mermaid dans ses versions récentes.
-- **Plateforme cible :** GitHub. Vérification du rendu des quatre diagrammes principaux sur la plateforme : *à compléter après le push (date et résultat)*. Une réussite avec mermaid-cli ne prouve pas la compatibilité avec la version de Mermaid utilisée par GitHub.
+- **Plateforme cible :** GitHub. Rendu vérifié le 16/12/2026 sur les pages GitHub des fichiers : les quatre diagrammes principaux (parcours, séquence, états, classes) s'affichent sans erreur, ainsi que les corrections de `05-verification.md`. La version de Mermaid utilisée par GitHub n'est pas affichée ; seule cette vérification sur la plateforme prouve la compatibilité.
 
 ## Limites du modèle
 

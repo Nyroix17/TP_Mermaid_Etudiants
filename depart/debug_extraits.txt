@@ -1,0 +1,18 @@
+EXTRAIT A — erreur de syntaxe volontaire
+
+flowchart TD
+    A["Saisir les dates"] --> B{"Dates valides ?"
+    B -->|Oui| C["Continuer"]
+
+EXTRAIT B — contradiction métier volontaire
+
+stateDiagram-v2
+    [*] --> EN_ATTENTE
+    EN_ATTENTE --> CONFIRMEE: paiement refuse
+    CONFIRMEE --> TERMINEE: fin du sejour
+    TERMINEE --> [*]
+
+EXTRAIT C — multiplicités incorrectes volontaires
+
+classDiagram
+    Client "0..*" --> "1" Reservation : effectue
